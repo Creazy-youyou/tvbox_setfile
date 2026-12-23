@@ -32,12 +32,19 @@
 在影视仓进入直播页面或 **设置 → 直播配置 / 直播线路**，手动添加以下任一地址：
 
 ```
-https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/main/live.txt
+https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/live.txt
 ```
 
 或 M3U 格式：
 
 ```
+https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/live.m3u
+```
+
+GitHub raw 地址（国内部分网络可能无法访问）：
+
+```
+https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/main/live.txt
 https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/main/live.m3u
 ```
 
@@ -55,7 +62,17 @@ https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/main/live.m3u
 | `n.json` | 5 个点播 JSON 源 + 直播 + 规则/解码设置等 | 影视仓 / TVBox（已去除注释，补齐 `sites`） |
 | `sim.json` | 5 个点播 JSON 源 + 直播（`mytv.txt`） | 影视仓 / TVBox（已去除失效插件声明） |
 
-在主页按「配置」，粘贴以下任一地址并保存：
+在主页按「配置」，粘贴以下任一地址并保存（**推荐 jsDelivr，国内通常可直连**）：
+
+```
+https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/config.json
+https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/tvbox.json
+https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/m.json
+https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/n.json
+https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/sim.json
+```
+
+GitHub raw 原始地址（国内部分网络会超时或被重置）：
 
 ```
 https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/main/config.json
@@ -65,11 +82,22 @@ https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/main/n.json
 https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/main/sim.json
 ```
 
-或 jsDelivr 镜像（把 `raw.githubusercontent.com/` 换成 `cdn.jsdelivr.net/gh/`，并在仓库名后加 `@main`）：
+jsDelivr 备用节点（任选其一，路径相同）：
 
 ```
-https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/config.json
+https://fastly.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/config.json
+https://gcore.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/config.json
+https://testingcf.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/config.json
 ```
+
+GitHub 代理镜像（任选其一，在原始地址前加前缀）：
+
+```
+https://ghproxy.net/https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/main/config.json
+https://gh-proxy.com/https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/main/config.json
+```
+
+> 配置文件内部的直播地址也已改为 jsDelivr，加载配置后不再依赖 raw.githubusercontent.com。
 
 ### 方式三：通用播放器（TiviMate / APTV / VLC）
 

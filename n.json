@@ -50,7 +50,7 @@
     {
       "name": "live",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/main/n.txt",
+      "url": "https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/n.txt",
       "playerType": 1,
       "ua": "okhttp/3.12.13",
       "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
