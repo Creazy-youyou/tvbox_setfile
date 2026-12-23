@@ -1,4 +1,4 @@
-# 🌍 国外新闻直播源 (TVBox / 影视仓)
+﻿# 🌍 国外新闻直播源 (TVBox / 影视仓)
 
 支持 **TVBox / 影视仓 / FongMi 影视** 等空壳软件的国外新闻直播源，均为公开免费流，并提供已实测可用的公开 JSON 采集接口。
 
@@ -62,14 +62,22 @@ https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/main/live.m3u
 | `n.json` | 5 个点播 JSON 源 + 直播 + 规则/解码设置等 | 影视仓 / TVBox（已去除注释，补齐 `sites`） |
 | `sim.json` | 5 个点播 JSON 源 + 直播（`mytv.txt`） | 影视仓 / TVBox（已去除失效插件声明） |
 
-在主页按「配置」，粘贴以下任一地址并保存（**推荐 jsDelivr，国内通常可直连**）：
+在主页按「配置」，粘贴以下任一地址并保存（**推荐 jsDelivr 固定标签 `@v20261223`，国内通常可直连，且不会被 `@main` 的旧缓存影响**）：
+
+```
+https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@v20261223/config.json
+https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@v20261223/tvbox.json
+https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@v20261223/m.json
+https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@v20261223/n.json
+https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@v20261223/sim.json
+```
+
+`@main` 地址也可以（新内容同步可能有缓存延迟）：
 
 ```
 https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/config.json
 https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/tvbox.json
 https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/m.json
-https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/n.json
-https://cdn.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/sim.json
 ```
 
 GitHub raw 原始地址（国内部分网络会超时或被重置）：
@@ -82,12 +90,12 @@ https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/main/n.json
 https://raw.githubusercontent.com/Creazy-youyou/tvbox_setfile/main/sim.json
 ```
 
-jsDelivr 备用节点（任选其一，路径相同）：
+jsDelivr 备用节点（任选其一，路径相同，把 `cdn.jsdelivr.net` 换成下面任一域名）：
 
 ```
-https://fastly.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/config.json
-https://gcore.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/config.json
-https://testingcf.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@main/config.json
+https://fastly.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@v20261223/config.json
+https://gcore.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@v20261223/config.json
+https://testingcf.jsdelivr.net/gh/Creazy-youyou/tvbox_setfile@v20261223/config.json
 ```
 
 GitHub 代理镜像（任选其一，在原始地址前加前缀）：
