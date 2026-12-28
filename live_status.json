@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T08:32:19Z",
+  "checked_at": "2026-12-28T09:35:08Z",
   "channels": [
     {
       "name": "BBC World News",
@@ -27,8 +27,8 @@
     },
     {
       "name": "Sky News",
-      "ok": false,
-      "status": 403,
+      "ok": true,
+      "status": 200,
       "url": "https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/17501/sde-fast-skynews/master.m3u8"
     },
     {
@@ -92,6 +92,6 @@
       "url": "https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8"
     }
   ],
-  "available": 14,
+  "available": 15,
   "total": 15
 }
